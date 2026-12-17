@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> ProsperoAI has a new owner and maintainer: [@quatrixone](https://github.com/quatrixone). This repository is archived; development continues at **[quatrixone/ProsperoAI](https://github.com/quatrixone/ProsperoAI)**.
+
 <p align="center">
   <a href="sce_sys/icon0.png"><img src="sce_sys/icon0.png" width="128" alt="ProsperoAI golden doorway icon used on PS5"></a>
 </p>
